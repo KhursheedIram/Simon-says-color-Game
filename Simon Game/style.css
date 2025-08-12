@@ -1,0 +1,56 @@
+div{
+  margin:auto;
+  display:flex;
+  flex-wrap:wrap;
+  justify-content: center;
+  width: 250px;
+}
+
+h3, p {
+  margin: 10px 0;
+}
+
+body{
+  text-align: center;
+  display:flex;
+  flex-direction:column;
+  flex-wrap:wrap;
+  height:100vh;
+  margin:0;
+  padding :0;
+  justify-content:center;
+  align-items:center;
+}
+
+button{
+  margin:5px;
+  height:100px;
+  width:100px;
+  border:3px solid black;
+  border-radius:20px;
+}
+
+#red{
+  background-color: red;
+}
+
+#blue{
+  background-color: blue;
+}
+
+#yellow{
+  background-color: yellow;
+}
+
+#green{
+  background-color: green;
+}
+
+.flash{
+  background-color: white;
+  opacity: 0.2; 
+}
+
+.alert{
+  background-color: red;
+}
